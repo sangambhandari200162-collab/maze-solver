@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LINE FOLLOWING MAZE SOLVER ROBOT</title>
+<style>
+  body { font-family: 'Arial', sans-serif; margin:0; padding:0; background: #f4f4f9; color:#333; }
+  header { background: #4a148c; color: #fff; text-align: center; padding: 2rem 1rem; }
+  header h1 { margin:0; font-size: 2rem; }
+  .section { padding: 2rem 1rem; max-width: 1000px; margin: auto; }
+  h2 { color: #4a148c; text-align: center; margin-bottom: 1.5rem; }
+  .components { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+  .component { background: #fff; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); padding: 1rem; text-align: center; flex: 1 1 200px; }
+  .component img { max-width: 150px; margin-bottom: 0.5rem; }
+  .working-principle { background: #fff; border-radius: 12px; padding: 1.5rem; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin-bottom: 2rem; }
+  .working-principle ol { padding-left: 1.2rem; }
+  footer { text-align: center; padding: 1rem; background: #4a148c; color: #fff; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>LINE FOLLOWING MAZE SOLVER ROBOT</h1>
+  <p>By: Sangam Bhandari (Leader), Aashreya Bista, Slok Chalise, Rojanman Singh, Prajwol Gharti, Alisha Rai, Susmita Karki, Pinky Shah</p>
+</header>
+
+<!-- Components Section -->
+<section class="section">
+  <h2>Components</h2>
+  <div class="components">
+    <div class="component">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg" alt="Arduino Uno">
+      <h3>Arduino UNO</h3>
+      <p>Main microcontroller that reads sensor inputs and controls motors.</p>
+    </div>
+    <div class="component">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/27/L298N_Dual_H_Bridge_Motor_Driver_module.jpg" alt="L298N Motor Driver">
+      <h3>L298N Motor Driver</h3>
+      <p>Controls motor speed and direction based on Arduino signals.</p>
+    </div>
+    <div class="component">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/IR_sensor_TCRT5000_on_white_background.jpg" alt="IR Sensor Module">
+      <h3>IR Sensor Module</h3>
+      <p>Detects black/white line on surface so robot can follow path.</p>
+    </div>
+    <div class="component">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/DC_motors_and_wheels.jpg" alt="DC Motors & Wheels">
+      <h3>DC Gear Motors + Wheels</h3>
+      <p>Drive the wheels — provide motion for the robot.</p>
+    </div>
+    <div class="component">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/7f/Plastic_caster_wheel_on_white_background.jpg" alt="Caster Wheel">
+      <h3>Caster / Ball Wheel</h3>
+      <p>Provides balance and smooth turning.</p>
+    </div>
+    <div class="component">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Arduino_robot_chassis_2WD.jpg" alt="Robot Chassis">
+      <h3>Robot Chassis</h3>
+      <p>Base frame where all components are mounted.</p>
+    </div>
+    <div class="component">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/9V_Battery_and_holder.jpg" alt="Battery Pack">
+      <h3>Battery Pack / Power Supply</h3>
+      <p>Powers motors and Arduino — usually 7–12V.</p>
+    </div>
+    <div class="component">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Breadboard_and_jumper_wires.jpg" alt="Breadboard and Jumper Wires">
+      <h3>Breadboard + Jumper Wires</h3>
+      <p>For connecting sensors, motors, and Arduino during testing.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Working Principle -->
+<section class="section">
+  <h2>Working Principle</h2>
+  <div class="working-principle">
+    <ol>
+      <li>IR sensor(s) detect the black line — black absorbs IR, white reflects.</li>
+      <li>Arduino processes sensor data to decide motor direction.</li>
+      <li>L298N motor driver adjusts motor speed/direction accordingly.</li>
+      <li>Motors drive wheels to follow the line accurately.</li>
+      <li>Maze logic handles T-junctions, turns, and path decisions.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- Reviews Section (Google Form) -->
+<section class="section">
+  <h2>Leave a Review & Rating</h2>
+  <!-- Replace YOUR_GOOGLE_FORM_EMBED_URL with your actual Google Form embed URL -->
+  <iframe src="YOUR_GOOGLE_FORM_EMBED_URL" width="100%" height="600" style="border:none; border-radius:12px;"></iframe>
+</section>
+
+<footer>
+  &copy; 2025 – Line Following Maze Solver Robot Project
+</footer>
+
+</body>
+</html>
